@@ -1,2 +1,1 @@
-my first note
-second line
+Line from conflict-test
